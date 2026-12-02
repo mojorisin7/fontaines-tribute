@@ -568,7 +568,7 @@ a.gig-button:hover { background: var(--band); color: #000; }
 .video-play:hover .video-play-icon { background: var(--fg); }
 
 /* Featured video: large portrait player beside its text, stacked on phones */
-.featured { display: grid; grid-template-columns: minmax(0, 24rem) 1fr; gap: 3rem; align-items: center; }
+.featured { display: grid; grid-template-columns: minmax(0, 36rem) 1fr; gap: 3.5rem; align-items: center; }
 .featured .video-play::after { content: ''; position: absolute; inset: 0; background: rgba(0, 0, 0, 0.3); }
 /* Round blue button with a black play triangle, so it stands out on any frame */
 .featured .video-play-icon {
