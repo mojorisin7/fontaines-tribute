@@ -1,10 +1,21 @@
 ---
 import Base from '../layouts/Base.astro';
+import FeaturedVideo from '../components/FeaturedVideo.astro';
 import VideoEmbed from '../components/VideoEmbed.astro';
 import videos from '../data/videos.json';
 
 // The band's YouTube Short from O2 Academy Leeds, shown large at the top of the page.
 const featured = { id: 'RQtcH2u7erM', title: 'Fontaines C.D. live at O2 Academy Leeds, 2026' };
+
+// The trailer is hosted on the site itself (public/video) and shown first under "More videos".
+// Keep video files under 25 MB: that is Cloudflare Pages' limit per file.
+const trailer = {
+  src: '/video/trailer.mp4',
+  poster: '/video/trailer-poster.jpg',
+  title: 'Fontaines C.D. live trailer',
+  width: 1080,
+  height: 1350,
+};
 
 // Edit src/data/videos.json. Each entry: { "url": "https://youtu.be/...", "title": "Starburster, live at the Brudenell" }
 // Any YouTube link works (watch, youtu.be, shorts or embed). They are shown under the featured video.
@@ -18,7 +29,7 @@ const list = (videos as Video[])
   .filter((v): v is Video & { id: string } => Boolean(v.id));
 ---
 
-<Base title="Videos" description="Watch Fontaines C.D. live at O2 Academy Leeds.">
+<Base title="Videos" description="Watch Fontaines C.D. live: the band's trailer and live videos.">
   <h1>Videos</h1>
 
   <section class="featured">
@@ -37,17 +48,19 @@ const list = (videos as Video[])
     </div>
   </section>
 
-  {list.length > 0 && (
-    <section>
-      <h2>More videos</h2>
-      <div class="video-grid">
-        {list.map((v) => (
-          <figure class:list={{ portrait: v.portrait }}>
-            <VideoEmbed id={v.id} title={v.title} portrait={v.portrait} />
-            <figcaption>{v.title}</figcaption>
-          </figure>
-        ))}
-      </div>
-    </section>
-  )}
+  <section>
+    <h2>More videos</h2>
+    <div class="video-grid">
+      <figure class="portrait">
+        <FeaturedVideo {...trailer} />
+        <figcaption>Trailer</figcaption>
+      </figure>
+      {list.map((v) => (
+        <figure class:list={{ portrait: v.portrait }}>
+          <VideoEmbed id={v.id} title={v.title} portrait={v.portrait} />
+          <figcaption>{v.title}</figcaption>
+        </figure>
+      ))}
+    </div>
+  </section>
 </Base>

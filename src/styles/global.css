@@ -566,6 +566,11 @@ a.gig-button:hover { background: var(--band); color: #000; }
   clip-path: polygon(30% 22%, 30% 78%, 78% 50%);
 }
 .video-play:hover .video-play-icon { background: var(--fg); }
+/* Self-hosted video (the trailer): poster with a play button until pressed */
+.featured-video { position: relative; width: 100%; background: #111; }
+.featured-video video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.featured-video-play { position: absolute; inset: 0; padding: 0; border: 0; background: rgba(0, 0, 0, 0.3); cursor: pointer; }
+.featured-video-play:hover .video-play-icon { background: var(--fg); }
 
 /* Featured video: large portrait player beside its text, stacked on phones */
 .featured { display: grid; grid-template-columns: minmax(0, 36rem) 1fr; gap: 3.5rem; align-items: center; }
