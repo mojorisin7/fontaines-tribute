@@ -49,7 +49,7 @@ The domains stay attached; only the content changes.
 | `src/data/gigs.json` | Gig list. Edit this to add gigs (Tier 1). Sample data for now. `status` is `live`, `sold-out` or `cancelled`. |
 | `src/data/music.json` | Music page: albums (title, release date, cover in `public/music/`), newest first. |
 | `src/data/videos.json` | Videos page: `{ "url": "<any YouTube link>", "title": "..." }` per video. Empty shows placeholders. |
-| `src/data/testimonials.json` | Testimonials page, plus two on Home and Book The Band. Empty for now, so those spots show "Awaiting content" markers. |
+| `src/data/testimonials.json` | Testimonials page. The first two in the file also show on Home and Book The Band. While it is empty, those spots show "Awaiting content" markers. |
 | `src/data/photos.json` | Photos added with `add-photos`. Not shown anywhere yet: the Gallery page was dropped from the client's page list (restore it from git if they take the gallery extra). |
 | `src/lib/gigs.ts` | Gig type, sorting, upcoming/past split, date formatting. Swap `loadGigs()` for Supabase in Tier 2. |
 | `src/components/GigMap.astro` | Leaflet map, one flag per gig |
@@ -128,4 +128,3 @@ with the tribute band's own material before the site goes live.
 - **Header logo:** `public/logo/fontaines-cd-logo.png` (`logo.image` in `src/config.ts`).
 - **Favicons:** `public/favicon-32.png`, `favicon-192.png` and `apple-touch-icon.png`, made from the temp logo.
 - **Band name:** `bandName` in `src/config.ts` is "Fontaines C.D.".
-- **Content:** the Testimonials "Awaiting content" markers (fill in `src/data/testimonials.json`).
