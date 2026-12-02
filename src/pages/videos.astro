@@ -1,21 +1,13 @@
 ---
 import Base from '../layouts/Base.astro';
-import FeaturedVideo from '../components/FeaturedVideo.astro';
 import VideoEmbed from '../components/VideoEmbed.astro';
 import videos from '../data/videos.json';
 
-// The trailer is hosted on the site itself (public/video). Keep video files under 25 MB:
-// that is Cloudflare Pages' limit per file.
-const trailer = {
-  src: '/video/trailer.mp4',
-  poster: '/video/trailer-poster.jpg',
-  title: 'Fontaines C.D. live trailer',
-  width: 1080,
-  height: 1350,
-};
+// The band's YouTube Short from O2 Academy Leeds, shown large at the top of the page.
+const featured = { id: 'RQtcH2u7erM', title: 'Fontaines C.D. live at O2 Academy Leeds, 2026' };
 
 // Edit src/data/videos.json. Each entry: { "url": "https://youtu.be/...", "title": "Starburster, live at the Brudenell" }
-// Any YouTube link works (watch, youtu.be, shorts or embed). They are shown under the trailer.
+// Any YouTube link works (watch, youtu.be, shorts or embed). They are shown under the featured video.
 interface Video { url: string; title: string }
 
 const youtubeId = (url: string) =>
@@ -26,13 +18,13 @@ const list = (videos as Video[])
   .filter((v): v is Video & { id: string } => Boolean(v.id));
 ---
 
-<Base title="Videos" description="Watch Fontaines C.D. live: the band's trailer and live videos.">
+<Base title="Videos" description="Watch Fontaines C.D. live at O2 Academy Leeds.">
   <h1>Videos</h1>
 
   <section class="featured">
-    <FeaturedVideo {...trailer} />
+    <VideoEmbed {...featured} portrait />
     <div class="featured-text">
-      <p class="eyebrow">Trailer</p>
+      <p class="eyebrow">Live at O2 Academy Leeds</p>
       <h2 class="featured-title">See the show</h2>
       <p>
         The lights, the crowd and the songs, played loud. If you want this at your venue, festival
