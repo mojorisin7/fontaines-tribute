@@ -52,7 +52,7 @@ img { max-width: 100%; display: block; }
 
 /* Shared all-caps display treatment */
 .caps, h1, h2, .brand, .site-header nav a, .button, .eyebrow,
-.gig-date, .gig-venue, .gig-city, .gig-button, .gig-soon, .live-title, .live-more, .gig-view-toggle button {
+.gig-date, .gig-venue, .gig-city, .gig-button, .gig-venue-tickets, .live-title, .live-more, .gig-view-toggle button {
   font-family: var(--font-display);
   font-stretch: var(--display-stretch);
   font-weight: var(--display-weight);
@@ -437,7 +437,7 @@ a.slide-eyebrow-link[hidden] { display: none; }
   text-decoration: none;
 }
 a.gig-button:hover { background: var(--band); color: #000; }
-.gig-soon { font-size: 1.1rem; opacity: 0.7; }
+.gig-venue-tickets { font-size: 1.1rem; opacity: 0.7; }
 
 .gig.cancelled .gig-date, .gig.cancelled .gig-venue, .gig.cancelled .gig-city { opacity: 0.45; text-decoration: line-through; }
 .gig.cancelled .gig-button { border-color: var(--muted); color: var(--muted); }

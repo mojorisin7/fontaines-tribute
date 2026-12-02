@@ -66,7 +66,7 @@ const parts = (d: string) => {
           {!past && g.status === 'live' && g.ticketUrl && (
             <a class="gig-button" href={g.ticketUrl} rel="noopener" target="_blank">Tickets</a>
           )}
-          {!past && g.status === 'live' && !g.ticketUrl && <span class="gig-soon">Tickets soon</span>}
+          {!past && g.status === 'live' && !g.ticketUrl && <span class="gig-venue-tickets">Tickets from venue</span>}
         </span>
       </li>
     );
