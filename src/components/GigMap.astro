@@ -95,7 +95,10 @@ const keyFlag = (fill: string) =>
     for (const g of gigs) {
       const view = viewOf(g);
       const past = view === 'past';
+      // Stagger each flag's drop-in (see .flag-pin in global.css), replayed whenever its view is shown.
+      const order = bounds[view].length;
       L.marker([g.lat, g.lng], { icon: past ? pastFlag : upcomingFlag, title: g.venue })
+        .on('add', (e) => e.target.getElement()?.style.setProperty('--drop-delay', `${order * 120}ms`))
         .addTo(layers[view])
         .bindPopup(popup(g, past));
       bounds[view].push([g.lat, g.lng]);

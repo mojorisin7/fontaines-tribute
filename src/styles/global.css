@@ -483,6 +483,14 @@ a.gig-button:hover { background: var(--band); color: #000; }
 .gig-map .leaflet-popup-content { font-family: var(--font-body); }
 
 .flag-pin { filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.6)); }
+/* Flags drop slowly into place, one after another. The SVG animates, not the pin,
+   because Leaflet positions the pin with its own transform. */
+.flag-pin svg { animation: flag-drop 0.9s cubic-bezier(0.22, 1, 0.36, 1) var(--drop-delay, 0ms) both; }
+@keyframes flag-drop {
+  from { transform: translateY(-60px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) { .flag-pin svg { animation: none; } }
 
 /* Placeholder tiles (videos before any are added) */
 .placeholder {
