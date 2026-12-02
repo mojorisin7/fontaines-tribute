@@ -22,7 +22,7 @@ const youtubeId = (url: string) =>
   url.match(/(?:youtu\.be\/|v=|\/embed\/|\/shorts\/)([\w-]{11})/)?.[1];
 
 const list = (videos as Video[])
-  .map((v) => ({ ...v, id: youtubeId(v.url) }))
+  .map((v) => ({ ...v, id: youtubeId(v.url), portrait: v.url.includes('/shorts/') }))
   .filter((v): v is Video & { id: string } => Boolean(v.id));
 ---
 
@@ -50,8 +50,8 @@ const list = (videos as Video[])
       <h2>More videos</h2>
       <div class="video-grid">
         {list.map((v) => (
-          <figure>
-            <VideoEmbed id={v.id} title={v.title} />
+          <figure class:list={{ portrait: v.portrait }}>
+            <VideoEmbed id={v.id} title={v.title} portrait={v.portrait} />
             <figcaption>{v.title}</figcaption>
           </figure>
         ))}

@@ -551,6 +551,8 @@ a.gig-button:hover { background: var(--band); color: #000; }
 .video-grid figure { margin: 0; }
 .video-grid figcaption { color: var(--muted); font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; margin-top: 0.6rem; }
 .video, .video-placeholder { aspect-ratio: 16 / 9; width: 100%; background: #111; }
+.video.portrait { aspect-ratio: 9 / 16; }
+.video-grid figure.portrait { max-width: 22rem; }
 .video iframe { width: 100%; height: 100%; border: 0; display: block; }
 .video-play { position: relative; display: block; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: pointer; }
 .video-play img { width: 100%; height: 100%; object-fit: cover; }

@@ -4,12 +4,14 @@
 interface Props {
   id: string;
   title: string;
+  // Shorts are tall (9:16); their thumbnail has the frame in the middle, so it is cropped to fit.
+  portrait?: boolean;
 }
 
-const { id, title } = Astro.props;
+const { id, title, portrait = false } = Astro.props;
 ---
 
-<div class="video" data-id={id} data-title={title}>
+<div class:list={['video', { portrait }]} data-id={id} data-title={title}>
   <button type="button" class="video-play" aria-label={`Play video: ${title}`}>
     <img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" loading="lazy" />
     <span class="video-play-icon" aria-hidden="true"></span>
