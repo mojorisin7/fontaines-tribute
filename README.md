@@ -116,7 +116,6 @@ Edit `alt` in `photos.json` if you want a more specific description for screen r
 ## Notes
 
 - Layout and feel follow the Fontaines D.C. site, but the band uses its own name, logo, photos and wording. Do not copy their images, text or code.
-- All gig data in the repo is sample data. Replace before launch.
 
 ## Placeholders: do not launch with these
 
@@ -129,4 +128,4 @@ with the tribute band's own material before the site goes live.
 - **Header logo:** `public/logo/fontaines-cd-logo.png` (`logo.image` in `src/config.ts`).
 - **Favicons:** `public/favicon-32.png`, `favicon-192.png` and `apple-touch-icon.png`, made from the temp logo.
 - **Band name:** `bandName` in `src/config.ts` is "Fontaines C.D.".
-- **Content:** the Testimonials "Awaiting content" markers (fill in `src/data/testimonials.json`), sample gigs and social links.
+- **Content:** the Testimonials "Awaiting content" markers (fill in `src/data/testimonials.json`).

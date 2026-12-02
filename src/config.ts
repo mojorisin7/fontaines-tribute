@@ -8,12 +8,12 @@ export const site = {
   description: 'A tribute to Fontaines D.C. Live dates, music, videos and booking.',
   bookingEmail: 'bookings@fontainestributeband.com',
   // Footer icons, shown in this order. The email icon uses bookingEmail. Set each href to the
-  // band's own profile; remove a line to hide that icon. YouTube is still a PLACEHOLDER link.
+  // band's own profile; remove a line to hide that icon.
   socials: [
     { icon: 'email', label: 'Email' },
     { icon: 'facebook', label: 'Facebook', href: 'https://www.facebook.com/FontainesCD' },
     { icon: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/fontainesdctributeuk/' },
-    { icon: 'youtube', label: 'YouTube', href: 'https://youtube.com/' },
+    { icon: 'youtube', label: 'YouTube', href: 'https://www.youtube.com/channel/UCVBDWfxvtr8x57rf7_1J1mA' },
     { icon: 'tiktok', label: 'TikTok', href: 'https://www.tiktok.com/@fontainestributeband' },
   ],
 };
