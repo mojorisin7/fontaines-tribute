@@ -32,7 +32,7 @@ Uploads `holding/index.html` ("New website coming soon", kept out of search engi
 production branch of the same project, so it is what `fontainestributeband.com` and `.co.uk` show
 once they are added under the project's Custom domains. Every path serves it.
 
-At launch, after the placeholders below are replaced, deploy the real site over it:
+At launch, deploy the real site over it:
 
 ```bash
 npm run build && npx wrangler pages deploy dist --project-name fontaines-tribute --branch main
@@ -116,15 +116,3 @@ Edit `alt` in `photos.json` if you want a more specific description for screen r
 ## Notes
 
 - Layout and feel follow the Fontaines D.C. site, but the band uses its own name, logo, photos and wording. Do not copy their images, text or code.
-
-## Placeholders: do not launch with these
-
-These are Fontaines D.C.'s own artwork and branding, used only to preview the layout locally.
-Together they make the site look like the official band site, so all of them must be replaced
-with the tribute band's own material before the site goes live.
-
-- **Slider images:** `public/photos/hero/slide-1.jpg` to `slide-4.jpg`, and the `slide-1-no-text.jpg`
-  to `slide-3-no-text.jpg` copies with the words painted out. Set in `slides` in `src/config.ts`.
-- **Header logo:** `public/logo/fontaines-cd-logo.png` (`logo.image` in `src/config.ts`).
-- **Favicons:** `public/favicon-32.png`, `favicon-192.png` and `apple-touch-icon.png`, made from the temp logo.
-- **Band name:** `bandName` in `src/config.ts` is "Fontaines C.D.".

@@ -32,8 +32,6 @@ export const nav = [
 // eyebrow: 'next-gig' shows "Next stop: <city>, <date>" with a pin, from the next gig in gigs.json.
 // mobileImage (optional) is a tall version of the photo for phones (up to 760px wide), e.g.
 // 1080x2160, with the subject in the top half since the text covers the bottom.
-// PLACEHOLDER IMAGES: slide-1 to slide-4 are Fontaines D.C. artwork, used only to preview
-// the layout locally. Replace with the band's own photos before the site goes live.
 export const slides = [
   {
     image: '/photos/hero/slide-4.jpg',
