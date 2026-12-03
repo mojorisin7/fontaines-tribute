@@ -4,12 +4,13 @@ import GigList from '../components/GigList.astro';
 import HeroSlider from '../components/HeroSlider.astro';
 import Testimonials from '../components/Testimonials.astro';
 import { loadGigs } from '../lib/gigs';
+import { band } from '../lib/structured-data';
 import { site } from '../config';
 
 const gigs = loadGigs();
 ---
 
-<Base title="Home" overlayHeader>
+<Base title="Home" overlayHeader structuredData={band()}>
   <HeroSlider />
 
   <section class="bio">
@@ -17,8 +18,8 @@ const gigs = loadGigs();
     <div class="bio-text">
       <h2 class="bio-title">{site.bandName}</h2>
       <p>
-        Dark, loud and unapologetically intense. Fontaines C.D. channel the heart and soul of
-        Fontaines D.C., delivering a powerful tribute to the Dublin post-punk icons.
+        Dark, loud and unapologetically intense. Fontaines C.D. are a Fontaines D.C. tribute band,
+        channelling the heart and soul of the Dublin post-punk icons.
       </p>
       <p>
         From “Boys in the Better Land” and “Starburster”, to the expansive songs of the new hit album

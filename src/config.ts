@@ -5,7 +5,9 @@ export const site = {
   // Black on transparent; the CSS inverts it to white over dark backgrounds.
   logo: { image: '/logo/fontaines-cd-logo.png', main: 'Fontaines', suffix: 'C.D.', tag: 'Tribute' },
   tagline: 'Tribute band tagline goes here. Replace with the client\'s own wording.',
-  description: 'A tribute to Fontaines D.C. Live dates, music, videos and booking.',
+  description: 'Fontaines C.D., a Fontaines D.C. tribute band. Live dates, music, videos and booking for venues, festivals and events.',
+  // Home page title in Google and browser tabs; other pages use "<page> | <bandName>".
+  homeTitle: 'Fontaines C.D. | Fontaines D.C. Tribute Band',
   bookingEmail: 'bookings@fontainestributeband.com',
   // Footer icons, shown in this order. The email icon uses bookingEmail. Set each href to the
   // band's own profile; remove a line to hide that icon.

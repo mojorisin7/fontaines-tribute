@@ -113,6 +113,15 @@ Edit `alt` in `photos.json` if you want a more specific description for screen r
 3. Add a login page and an admin form that geocodes the postcode (postcodes.io) before saving.
 4. Add photo uploads to Supabase Storage.
 
+## Search engines
+
+- The live address is `site` in `astro.config.mjs`. Canonical links, link previews, `sitemap.xml` and the
+  structured data all use it. The sitemap lists the pages in `nav` (`src/config.ts`).
+- The home page title is `homeTitle` in `src/config.ts`; other pages are "<page> | <band name>".
+- `src/lib/structured-data.ts` describes the band (with its socials) on the home page and each upcoming gig on the
+  Live page, so gigs can show in Google's event listings. Gig data is fixed at build time, so redeploy after importing gigs.
+- Google Search Console: verify the domain, then submit `https://fontainestributeband.com/sitemap.xml`.
+
 ## Notes
 
 - Layout and feel follow the Fontaines D.C. site, but the band uses its own name, logo, photos and wording. Do not copy their images, text or code.
